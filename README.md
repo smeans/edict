@@ -16,17 +16,6 @@ assert e.get_deep('a.b') == 1
 print(e.to_xml(root_tag='root', indent_str='  '))
 ```
 
-Packaging
----------
-
-This repository includes a minimal ``pyproject.toml`` for building with
-setuptools. To build a wheel locally:
-
-```powershell
-python -m pip install --upgrade build
-python -m build
-```
-
 License
 -------
 
